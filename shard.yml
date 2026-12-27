@@ -1,0 +1,10 @@
+name: ara5189
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Roguelikes Curator — roguelikes curator with annotated selection, criteria, personal rankings and local recommendations (ARA 5189, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5189:
+    main: src/main.cr
